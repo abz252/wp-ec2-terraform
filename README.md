@@ -24,7 +24,7 @@ aws configure
 Clone this repository to your local machine:
 
 ```bash
-git clone https://github.com/abz252/wp-ec2-terraform.git
+git clone  https://github.com/abz252/wp-ec2-terraform.git
 cd wordpress_app
 ```
 ### 3. Set Your AMI and Instance Type
